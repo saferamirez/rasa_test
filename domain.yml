@@ -1,33 +1,25 @@
 version: "3.1"
 
 intents:
-  - greet
-  - goodbye
-  - affirm
-  - deny
-  - mood_great
-  - mood_unhappy
-  - bot_challenge
+  - saludar
+  - despedir
+  - afirmar
+  - negar
 
 responses:
-  utter_greet:
-  - text: "Hey! How are you?"
+  utter_saludar:
+  - text: "¡Hola! ¿Cómo puedo ayudarte?"
+  - text: "¡Qué bueno verte! ¿En qué te puedo asistir?"
 
-  utter_cheer_up:
-  - text: "Here is something to cheer you up:"
-    image: "https://i.imgur.com/nGF1K8f.jpg"
+  utter_despedir:
+  - text: "¡Hasta pronto!"
+  - text: "¡Adiós! Que tengas un buen día."
 
-  utter_did_that_help:
-  - text: "Did that help you?"
+  utter_feliz:
+  - text: "¡Genial! Me alegra escuchar eso."
 
-  utter_happy:
-  - text: "Great, carry on!"
-
-  utter_goodbye:
-  - text: "Bye"
-
-  utter_iamabot:
-  - text: "I am a bot, powered by Rasa."
+  utter_entiendo:
+  - text: "Entendido."
 
 session_config:
   session_expiration_time: 60
